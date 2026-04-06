@@ -1,0 +1,66 @@
+﻿Naveen Kumar 
+Bachelor of Engineering — Computer Science
+Flutter | Angular | Native Android | AI/ML 
+Chennai, India  •  +91 8903877274  •  sjnaveenkumar@gmail.com  •  in/sjnaveenkumar/
+Overall Experience: 10 Years 
+
+
+SKILLS & TOOLS
+Dart, JavaScript, TypeScript, HTML5, CSS3, SCSS, Python, Node.js, Java, TDD, BDD, CI/CD, BloC, Riverpod,  MVVM, Flutter, Angular, Ionic, Cordova, Capacitor, Firebase, Deep Linking, Apps Linking,  Google Maps, GIT, GitHub Actions, GitLab, BitBucket, Teamcity, Docker, AWS EC2, Lambda, ECS, ECR, GCP. 
+
+
+WORK EXPERIENCE
+Staff Engineer - Product and Platform Engineering | Altimetrik (client - Samsung) | Chennai, IN        Nov 2023 – Present
+Flutter, Dart, Java, Kotlin, Swift, CI/CD
+* End-to-End Module Management: Spearhead the development of modules for ShopApp, an eCommerce application for Samsung, overseeing the entire lifecycle from requirements analysis to feature delivery, testing, and build deployment.
+* State Management Expertise: Utilise state management concepts such as BLoC and Riverpod to ensure scalable and maintainable code architecture, optimising app performance and state handling.
+* Automation Solutions: Developed and implemented Python scripts to automate repetitive tasks, significantly enhancing development efficiency and reducing manual effort.
+* CI/CD Pipeline Implementation: Established and optimised a CI/CD pipeline using GitHub Actions, integrating automation test cases and managing seamless builds and deployments to QA, App Store, and Play Store.
+* Library Development: Customised and created multiple libraries to enhance app performance and quality.
+* Customer Champion Award: Recognised with the 'Customer Champion' award for delivering exceptional value and contributing significantly to the success of the product.
+* AI: Writing test cases using Gen AI LLM and automated workflows using Agentic AI
+
+
+Senior Software Engineer | Trimble Transportation | Chennai, IN        June 2021 – Nov 2023
+Ionic, Angular, Typescript, Flutter, Dart, Java, Cordova, Swift, CI/CD, Github Actions, BLoC, Riverpod, MVVM
+* Feature Development: Conduct comprehensive analysis, design, and development of robust features for the mobile application, employing meticulous design and efficient development practices.
+* Caching Mechanism: Designed and integrated a caching mechanism using NgRx within the Angular framework, significantly improving application performance and responsiveness.
+* Modernisation Efforts: Led the modernisation of legacy on-premise applications by transitioning them to advanced, cloud-based architectures.
+* Mentorship: Provided mentorship to junior developers, guiding them in software development and instilling best practices and industry standards.
+* Testing Integration: Successfully incorporated the Karma/Jasmine unit testing framework into the project, integrating it into the CI pipeline to enhance code quality and support robust development practices.
+* Migration to Flutter: Led the migration of an Order Management and Truck Tracking App to Flutter, utilising MVVM architecture and Riverpod framework. Implemented Unit Testing, Widget Testing, and Integration Testing, automating the CI pipeline with GitHub Actions for seamless building and deployment to app stores.
+* Internal Contributions: Contributed to internal projects by designing and developing an app on Flutter using the BLoC pattern and a flavour-based approach.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Technical Lead | Nokia Networks | Chennai, IN        November 2017 – June 2021
+Ionic, Angular, Typescript, Java, Cordova, Capacitor, Swift, CI/CD
+* Lead Contributor: Played a pivotal role as a lead contributor to the development of the Nokia WiFi Hybrid mobile application.
+* Architectural Redesign: Successfully orchestrated the architectural redesign of the Nokia WiFi mobile app, delivering the project ahead of schedule.
+* Mentorship: Assumed a mentoring role, providing guidance and support to junior team members throughout the application development and testing processes, emphasising industry best practices.
+* CI/CD Pipeline Development: Spearheaded the establishment of a robust Continuous Integration/Continuous Deployment (CI/CD) pipeline, enabling seamless integration of unit test cases and smooth deployment to various app stores.
+* Innovation & Cost Savings: Received recognition and accolades for conceptualising and implementing a hardware functionality simulation application, which significantly optimised testing processes and resulted in substantial cost savings of over 2000 EUR per team.
+* Promotion Achievement: Achieved promotion from Senior Engineer to Technical Lead within one year, reflecting rapid learning aptitude and outstanding performance.
+
+
+Android Developer | Tesark Technologies | Chennai, IN        July 2016 – November 2017
+Java, Kotlin, Swift, Android IoT
+* Native Android Development: Actively participated in the development of several Native Android applications using Java and Kotlin, making significant contributions to their successful implementation.
+* Leadership Promotion: Recognised for exemplary performance and promoted to a leadership position, where I spearheaded an IoT project of considerable importance.
+
+
+
+
+PUBLICATIONS (https://medium.com/@sjnaveenkumar )
+* Published an article in Medium on How to write a generic HTTP Module in Angular/Typescript.
